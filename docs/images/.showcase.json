@@ -1,0 +1,134 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Interactive England crime map with regional conviction demographics and detailed offence codes from official open data",
+   "icon_sha256": "7cf73686a36ff5a81a8440d549b8155f27df5ed23bc30de9151b20bdb7d31b3e",
+   "language": "HTML",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "england-crime-atlas",
+   "topics": [
+    "complete-tech-ai-research",
+    "crime-data",
+    "data-visualization",
+    "map",
+    "open-data"
+   ],
+   "type": "research",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/banner.png",
+   "generation:docs/images/card.svg",
+   "staged:README.md",
+   "staged:docs/images/banner.png",
+   "staged:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "dbba468d326c95096e900943b9e118eb722576c092cb02cce7859e8a4b669f20"
+   },
+   "docs/images/banner.png": {
+    "sha256": "9fb56f056c805e5b3a2c4faa54aef1f99fd29bcda749fe6cbdb054d0d6f7e130"
+   },
+   "docs/images/card.svg": {
+    "sha256": "ddd2e02db7f1a39389503997e2459258e358c101e0fb4ec3ef05cfbc929245c5"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "README.md": {
+   "bytes": 16271,
+   "fingerprint": "efde84ac88d304a5a000638e49f40cdd9d4835f33aa1b216b1d70ab34b5c8ad2",
+   "repository_id": 1397712121,
+   "sha256": "dbba468d326c95096e900943b9e118eb722576c092cb02cce7859e8a4b669f20",
+   "staged_description": {
+    "live_description_sha256": "f5f33bcf8b653bee6460bfdc3ece3991f4d1bd5d133c2e30738139a5c1d1cac0",
+    "sha256": "ea9180f647530a69bf5f46cae696aaed830604554cd612046c19e245da7c7dc6",
+    "text": "Interactive England crime map with regional conviction demographics and detailed offence codes from official open data."
+   },
+   "tagline_sha256": "6d906b22a4f2303fd90979de9b0ba41c6f5c7d883a0813846d06bb7a4d54a51b"
+  },
+  "banner.png": {
+   "bytes": 61013,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      79.7,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "HTML"
+    },
+    {
+     "box": [
+      611.7,
+      243.0,
+      147.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "CI workflows"
+    }
+   ],
+   "fingerprint": "92585c0277ad20152b7dd8672defe453adb9428406215c3d0aac8de566b1aa6c",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1397712121,
+   "scale": 1,
+   "sha256": "9fb56f056c805e5b3a2c4faa54aef1f99fd29bcda749fe6cbdb054d0d6f7e130",
+   "staged_description": {
+    "live_description_sha256": "f5f33bcf8b653bee6460bfdc3ece3991f4d1bd5d133c2e30738139a5c1d1cac0",
+    "sha256": "ea9180f647530a69bf5f46cae696aaed830604554cd612046c19e245da7c7dc6",
+    "text": "Interactive England crime map with regional conviction demographics and detailed offence codes from official open data."
+   }
+  },
+  "card.svg": {
+   "bytes": 22998,
+   "fingerprint": "92585c0277ad20152b7dd8672defe453adb9428406215c3d0aac8de566b1aa6c",
+   "repository_id": 1397712121,
+   "sha256": "ddd2e02db7f1a39389503997e2459258e358c101e0fb4ec3ef05cfbc929245c5",
+   "staged_description": {
+    "live_description_sha256": "f5f33bcf8b653bee6460bfdc3ece3991f4d1bd5d133c2e30738139a5c1d1cac0",
+    "sha256": "ea9180f647530a69bf5f46cae696aaed830604554cd612046c19e245da7c7dc6",
+    "text": "Interactive England crime map with regional conviction demographics and detailed offence codes from official open data."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "efde84ac88d304a5a000638e49f40cdd9d4835f33aa1b216b1d70ab34b5c8ad2",
+  "first_run_at": "2026-12-02T09:20:56Z",
+  "last_changed_at": "2026-12-02T09:20:56Z",
+  "last_run_at": "2026-12-02T09:20:56Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/england-crime-atlas",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
