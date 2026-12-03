@@ -38,6 +38,8 @@ An interactive, self-contained map of recorded crime in England, plus a regional
 
 <sub>Screenshot of the running application: July 2026 recorded crime (excluding anti-social behaviour) on a 2 km grid. Blank areas are not evidence of zero crime; see [coverage gaps](#limitations).</sub>
 
+[![Recorded crime in England, July 2026: a 2 km grid over the OpenStreetMap basemap, with a sidebar showing 408,722 mappable recorded crimes in 14,317 occupied grid cells. Coverage gaps are described below.](docs/assets/overview-recorded-crime.png)](results/2026-07/index.html)
+
 ## Notes
 
 ### Why explore it
@@ -65,6 +67,8 @@ The two views are deliberately kept apart. Do not combine them.
 
 [View the conviction demographics screenshot](docs/assets/conviction-demographics.png) · [Open the report](results/2026-07/index.html)
 
+<a href="results/2026-07/index.html"><img src="docs/assets/conviction-demographics.png" alt="Conviction profiles view for all 38 English force areas, indictable offences: 214,584 conviction occasions. The sidebar shows separate bar charts for sex (86.1% male, 13.9% female), age at court proceedings and ethnicity, including a 27.9% Unknown ethnicity bar. The map shades force areas by conviction occasions on a logarithmic scale." width="900"></a>
+
 Conviction profiles view for all 38 English force areas, indictable offences: 214,584 conviction occasions. The sidebar shows separate bar charts for sex (86.1% male, 13.9% female), age at court proceedings and ethnicity, including a 27.9% Unknown ethnicity bar. The map shades force areas by conviction occasions on a logarithmic scale.
 
 Each chart is a separate marginal distribution of the same selected total; they cannot be cross-tabulated. Unknowns stay in the denominator: in the default indictable view, ethnicity is unknown for 27.9% of occasions, and the tool shows that rather than hiding it.
@@ -74,6 +78,8 @@ Each chart is a separate marginal distribution of the same selected total; they 
 ### Weapon offences, by legal code
 
 [View the weapon offences screenshot](docs/assets/weapon-offences.png) · [Open the report](results/2026-07/index.html)
+
+<a href="results/2026-07/index.html"><img src="docs/assets/weapon-offences.png" alt="Weapon offences view for all English force areas: subtype list led by 'Possession of article with blade or point' with 8,447 occasions, and detailed Home Office codes such as 00826 'Having an article with a blade or point in a public place' with 7,961 occasions. The map shades force areas by weapon-offence conviction occasions." width="900"></a>
 
 Weapon offences view for all English force areas: subtype list led by 'Possession of article with blade or point' with 8,447 occasions, and detailed Home Office codes such as 00826 'Having an article with a blade or point in a public place' with 7,961 occasions. The map shades force areas by weapon-offence conviction occasions.
 
